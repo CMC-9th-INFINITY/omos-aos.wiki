@@ -45,6 +45,8 @@
 특정 라이브러리를 가져올 때 라이브러리의 모든 메서드를 가져오는 `*` 정규화를 사용하지 않습니다.  
 자동으로 import 구문이 `*` 로 변경되는 경우에는 설정에서 해당 기능을 해제합니다.
 
+![import](https://user-images.githubusercontent.com/68587360/225315909-9c2a75fa-f028-4b00-adcc-6381b0841f2a.PNG)
+
 ### Good (o)
 ```kotlin
 import foo.Bar
